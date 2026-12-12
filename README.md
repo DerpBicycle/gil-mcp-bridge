@@ -86,11 +86,11 @@ Speak newline-delimited JSON-RPC 2.0 to stdin (single messages or batches of up 
 
 The server's name and logo come through in the `initialize` response, along with research instructions for the model.
 
-- **Tools:** `search`, `fetch`, `search_in_document`, `get_document`, `get_pages`, `list_documents`, `list_recent`, `list_popular`, `list_tags`, `get_facets`, `get_figures`, `get_tables`, `get_entities`, `get_entity`, `connect_entities`, `get_citation`, `get_similar`, `get_related`, `list_collections`, `list_writers`, `get_glossary_term`, `steam_market`
+- **Tools:** `search`, `fetch`, `search_in_document`, `get_document`, `get_pages`, `list_documents`, `list_recent`, `list_popular`, `list_tags`, `get_facets`, `get_figures`, `get_tables`, `get_entities`, `get_entity`, `connect_entities`, `get_citation`, `get_similar`, `get_related`, `list_collections`, `list_writers`, `get_glossary_term`, `steam_market`, `steam_sales`
 - **Resources:** `gil://documents/{slug}`, `gil://documents/{slug}/page/{page}`, `gil://documents/{slug}/figures`, `gil://collections/{slug}`, `gil://writers/{slug}`, `gil://glossary/{term}`
 - **Prompts:** `summarize_document`, `compare_publishers`, `find_evidence`, `catch_up`
 
-Fair use: 2,000 tool calls a day (resets at midnight UTC) and 30 a minute, per user across all keys and tokens. Each tool result reports what is left in `_meta.usage`.
+Fair use on Pro: 1,000 tool calls a day (resets at midnight UTC) and 30 a minute, per user across all keys and tokens. Each tool result reports what is left in `_meta.usage`.
 
 ## Commands
 
